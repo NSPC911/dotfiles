@@ -41,7 +41,7 @@ bars:
       center: ["clock"]
       right:
         [
-          "window_switcher",
+          # "window_switcher",
           "media",
           "systray",
           "toggle_keyboard",

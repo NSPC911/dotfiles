@@ -66,25 +66,24 @@ helix
 #### uv tools
 <!--uv tool list --show-with --show-extras --show-version-specifiers, remove `- `-->
 ```
-ansible-lint v26.10.0
+ansible-lint v26.11.1
 gitfetch v1.3.2 [required:  git+https://github.com/matars/gitfetch@4a113b5e05d200c83422d30e21391b47886186e0]
 hike v1.4.0
-mistral-vibe v2.26.1
-poethepoet v0.48.0
-poetry v2.5.1
+poethepoet v0.49.0
+poetry v2.5.2
 ptf v0.1.0 [required:  git+https://github.com/nspc911/ptf]
 pyright v1.1.414
-pytrash v0.4.0
+pytrash v0.5.0
 rich-cli v1.8.1
-ruff v0.17.0
-ty v0.0.49 [required: ==0.0.49]
+ruff v0.17.6
+ty v0.0.80 [required: ==0.0.80]
 ```
 
 #### pnpm global installs
 <!--pnpm list -g, remove unnecessary parts-->
 <!--or if possible, run 'pnpm list --global --json | jq -r ".[0].dependencies[] | `"\(.from)@\(.version)`""',-->
 ```
-@astrojs/language-server@2.17.2
+@astrojs/language-server@2.17.3
 @fsouza/prettierd@0.27.0
 corepack@0.35.0
 live-server@1.2.2
@@ -134,17 +133,17 @@ vscode-langservers-extracted@4.10.0
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  Language              Files        Lines         Code     Comments       Blanks
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- JSON                     51         5718         5717            0            1
+ JSON                     50         5639         5638            0            1
  Scheme                    7         2467         2066          118          283
- TOML                     12         2016         1683          166          167
- PowerShell                4         1281         1115           67           99
- YAML                      5         1200         1079           54           67
- CSS                       2         1197         1036           28          133
+ TOML                     12         2018         1683          168          167
+ PowerShell                4         1286         1120           67           99
+ YAML                      5         1200         1078           55           67
+ CSS                       2         1185         1023           28          134
  INI                       1          687          170          414          103
- Lua                       1          303          273           14           16
- Markdown                  2          175            0          148           27
+ Lua                       1          314          275           22           17
+ Markdown                  2          174            0          147           27
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- Total                    85        15044        13139         1009          896
+ Total                    84        14970        13053         1019          898
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 

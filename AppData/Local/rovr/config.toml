@@ -26,15 +26,18 @@ icon = ""
 color = "#E74C3C"
 pattern = "*.pxo"
 
+[settings.ipc]
+enabled = true
+
 [settings.previewers.pixelorama]
 command = ['pixelorama', '--headless', '--quit', '--', '%h', '--export', '--output', '%file']
 file = "%temp.png"
 type = "image"
 
-[settings.previewers.libreoffice]
-command = ["python", "~/Git/NSPC911/libre.py", "%h", "%file"]
-file = "%temp.pdf"
-type = "pdf"
+# [settings.previewers.libreoffice]
+# command = ["python", "~/Git/NSPC911/libre.py", "%h", "%file"]
+# file = "%temp.pdf"
+# type = "pdf"
 
 [settings.preview_rules]
 "application/(vnd\\.)?openxmlformats-officedocument.*" = "libreoffice"

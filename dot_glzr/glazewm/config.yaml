@@ -10,7 +10,7 @@ general:
     trigger: "window_focus"
 
   hide_method: "cloak"
-  show_all_in_taskbar: true
+  show_all_in_taskbar: false
 
 # Animation settings for workspace switches (slide-in + fade-out).
 animations:

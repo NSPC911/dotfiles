@@ -4,8 +4,8 @@
       "Info": "",
       "Name": "7zip",
       "Source": "main",
-      "Updated": "2026-10-22T15:51:33.2479039+08:00",
-      "Version": "26.05"
+      "Updated": "2026-11-12T15:04:38.9221093+08:00",
+      "Version": "26.06"
     },
     {
       "Info": "",
@@ -39,8 +39,8 @@
       "Info": "",
       "Name": "beeper",
       "Source": "extras",
-      "Updated": "2026-11-07T12:50:06.8666576+08:00",
-      "Version": "4.3.284"
+      "Updated": "2026-11-25T14:51:53.9560821+08:00",
+      "Version": "4.3.340"
     },
     {
       "Info": "",
@@ -67,15 +67,15 @@
       "Info": "",
       "Name": "cap",
       "Source": "le-bucket",
-      "Updated": "2026-10-31T21:34:46.5706157+08:00",
-      "Version": "0.6.2"
+      "Updated": "2026-11-25T14:52:11.697171+08:00",
+      "Version": "0.6.3"
     },
     {
       "Info": "",
       "Name": "carapace-bin",
       "Source": "extras",
-      "Updated": "2026-11-04T14:20:22.9798501+08:00",
-      "Version": "1.8.2"
+      "Updated": "2026-11-25T14:51:55.2463048+08:00",
+      "Version": "1.8.5"
     },
     {
       "Info": "",
@@ -95,22 +95,22 @@
       "Info": "",
       "Name": "chezmoi",
       "Source": "main",
-      "Updated": "2026-11-04T14:20:22.4123518+08:00",
-      "Version": "2.74.0"
+      "Updated": "2026-11-25T14:51:55.1856065+08:00",
+      "Version": "2.74.2"
     },
     {
       "Info": "",
       "Name": "clink",
       "Source": "main",
-      "Updated": "2026-10-26T21:40:12.8040001+08:00",
-      "Version": "1.9.35"
+      "Updated": "2026-11-25T14:51:56.9794069+08:00",
+      "Version": "1.9.37"
     },
     {
       "Info": "",
       "Name": "codex",
       "Source": "main",
-      "Updated": "2026-11-07T12:49:00.4650385+08:00",
-      "Version": "0.167.0"
+      "Updated": "2026-11-25T14:52:13.235448+08:00",
+      "Version": "0.172.0"
     },
     {
       "Info": "",
@@ -130,8 +130,8 @@
       "Info": "",
       "Name": "copilot-language-server",
       "Source": "le-bucket",
-      "Updated": "2026-11-04T14:20:25.7234765+08:00",
-      "Version": "1.566.0"
+      "Updated": "2026-11-25T14:52:06.8914579+08:00",
+      "Version": "1.574.1"
     },
     {
       "Info": "",
@@ -144,8 +144,8 @@
       "Info": "",
       "Name": "delta",
       "Source": "main",
-      "Updated": "2026-10-12T17:47:29.0487885+08:00",
-      "Version": "0.20.1"
+      "Updated": "2026-11-25T14:52:06.7301303+08:00",
+      "Version": "0.22.0"
     },
     {
       "Info": "",
@@ -158,8 +158,8 @@
       "Info": "",
       "Name": "dotnet8-sdk",
       "Source": "versions",
-      "Updated": "2026-10-26T21:41:14.7110444+08:00",
-      "Version": "8.0.427"
+      "Updated": "2026-11-12T15:06:30.6137953+08:00",
+      "Version": "8.0.428"
     },
     {
       "Info": "",
@@ -186,22 +186,29 @@
       "Info": "",
       "Name": "fd",
       "Source": "main",
-      "Updated": "2026-11-07T12:49:31.3769888+08:00",
-      "Version": "10.5.1"
+      "Updated": "2026-11-12T15:04:49.7837502+08:00",
+      "Version": "10.5.2"
     },
     {
       "Info": "",
       "Name": "ffmpeg",
       "Source": "main",
-      "Updated": "2026-09-24T19:10:05.6289528+08:00",
-      "Version": "9.0.2"
+      "Updated": "2026-11-25T14:52:13.6411434+08:00",
+      "Version": "9.1"
     },
     {
       "Info": "",
       "Name": "filelight",
       "Source": "extras",
-      "Updated": "2026-11-04T14:20:54.0409195+08:00",
-      "Version": "26.08-2243"
+      "Updated": "2026-11-25T14:52:30.505263+08:00",
+      "Version": "26.12-2288"
+    },
+    {
+      "Info": "",
+      "Name": "firefox",
+      "Source": "extras",
+      "Updated": "2026-11-30T10:50:51.2435768+08:00",
+      "Version": "161.0"
     },
     {
       "Info": "",
@@ -214,22 +221,22 @@
       "Info": "",
       "Name": "fzf",
       "Source": "main",
-      "Updated": "2026-10-12T17:48:31.54525+08:00",
-      "Version": "0.74.5"
+      "Updated": "2026-11-12T15:04:51.0412163+08:00",
+      "Version": "0.75.0"
     },
     {
       "Info": "",
       "Name": "gh",
       "Source": "main",
-      "Updated": "2026-10-31T21:35:31.9681721+08:00",
-      "Version": "2.103.3"
+      "Updated": "2026-11-25T14:52:13.580099+08:00",
+      "Version": "2.105.0"
     },
     {
       "Info": "",
       "Name": "git",
       "Source": "main",
-      "Updated": "2026-10-26T21:41:53.7587753+08:00",
-      "Version": "2.56.0.4"
+      "Updated": "2026-11-12T15:06:34.9585289+08:00",
+      "Version": "2.56.1"
     },
     {
       "Info": "",
@@ -242,8 +249,8 @@
       "Info": "",
       "Name": "gitoxide",
       "Source": "main",
-      "Updated": "2026-10-26T21:42:12.7364274+08:00",
-      "Version": "0.61.0"
+      "Updated": "2026-11-25T14:52:18.1746043+08:00",
+      "Version": "0.62.0"
     },
     {
       "Info": "",
@@ -256,22 +263,22 @@
       "Info": "",
       "Name": "go",
       "Source": "main",
-      "Updated": "2026-10-21T19:43:58.8120262+08:00",
-      "Version": "1.27.3"
+      "Updated": "2026-11-12T15:07:53.9813075+08:00",
+      "Version": "1.27.4"
     },
     {
       "Info": "",
       "Name": "harper",
       "Source": "main",
-      "Updated": "2026-11-07T12:49:49.7387496+08:00",
-      "Version": "3.1.0"
+      "Updated": "2026-11-25T14:52:20.9268505+08:00",
+      "Version": "3.3.0"
     },
     {
       "Info": "",
       "Name": "helium",
       "Source": "extras",
-      "Updated": "2026-11-07T12:50:19.0420146+08:00",
-      "Version": "0.21.1.1"
+      "Updated": "2026-11-25T14:52:31.392832+08:00",
+      "Version": "0.22.4.1"
     },
     {
       "Info": "",
@@ -298,8 +305,8 @@
       "Info": "",
       "Name": "imagemagick",
       "Source": "main",
-      "Updated": "2026-11-04T14:20:42.089114+08:00",
-      "Version": "7.1.2-35"
+      "Updated": "2026-11-25T14:52:23.9989725+08:00",
+      "Version": "7.1.2-36"
     },
     {
       "Info": "",
@@ -326,29 +333,29 @@
       "Info": "",
       "Name": "keyviz",
       "Source": "extras",
-      "Updated": "2026-08-12T10:48:46.953604+08:00",
-      "Version": "2.1.1"
+      "Updated": "2026-11-25T14:52:25.7965324+08:00",
+      "Version": "2.1.2"
     },
     {
       "Info": "",
       "Name": "lazygit",
       "Source": "extras",
-      "Updated": "2026-10-21T19:42:20.8043119+08:00",
-      "Version": "0.66.2"
+      "Updated": "2026-11-12T15:05:04.9164509+08:00",
+      "Version": "0.66.3"
     },
     {
       "Info": "",
       "Name": "libreoffice",
       "Source": "extras",
-      "Updated": "2026-11-04T10:58:01.7041466+08:00",
-      "Version": "26.8.2"
+      "Updated": "2026-11-25T14:59:24.0909806+08:00",
+      "Version": "26.8.3"
     },
     {
       "Info": "",
       "Name": "localsend",
       "Source": "extras",
-      "Updated": "2026-08-28T09:23:55.220547+08:00",
-      "Version": "1.18.2"
+      "Updated": "2026-11-25T14:52:31.5329749+08:00",
+      "Version": "1.19.0"
     },
     {
       "Info": "",
@@ -396,29 +403,29 @@
       "Info": "",
       "Name": "nodejs",
       "Source": "main",
-      "Updated": "2026-10-31T21:36:20.9886601+08:00",
-      "Version": "26.13.0"
+      "Updated": "2026-11-12T15:06:15.026241+08:00",
+      "Version": "26.13.1"
     },
     {
       "Info": "",
       "Name": "notepadplusplus",
       "Source": "extras",
-      "Updated": "2026-11-07T12:50:36.798604+08:00",
-      "Version": "8.9.9"
+      "Updated": "2026-11-12T15:05:59.5662609+08:00",
+      "Version": "8.9.9.1"
     },
     {
       "Info": "",
       "Name": "nu",
       "Source": "main",
-      "Updated": "2026-10-12T17:53:17.3168691+08:00",
-      "Version": "0.116.1"
+      "Updated": "2026-11-12T15:06:15.7180662+08:00",
+      "Version": "0.117.0"
     },
     {
       "Info": "",
       "Name": "obs-studio",
       "Source": "extras",
-      "Updated": "2026-10-31T21:36:41.2366442+08:00",
-      "Version": "33.0.1"
+      "Updated": "2026-11-25T14:52:48.2025037+08:00",
+      "Version": "33.0.3"
     },
     {
       "Info": "",
@@ -429,24 +436,17 @@
     },
     {
       "Info": "",
-      "Name": "ollama-full",
-      "Source": "extras",
-      "Updated": "2026-11-07T14:35:31.6281114+08:00",
-      "Version": "0.40.15"
-    },
-    {
-      "Info": "",
       "Name": "onefetch",
       "Source": "extras",
-      "Updated": "2026-11-04T14:20:36.4497431+08:00",
-      "Version": "3.2.0"
+      "Updated": "2026-11-25T14:52:39.932314+08:00",
+      "Version": "3.3.0"
     },
     {
       "Info": "",
       "Name": "opencode",
       "Source": "main",
-      "Updated": "2026-10-31T21:36:50.236966+08:00",
-      "Version": "1.19.5"
+      "Updated": "2026-11-25T18:01:53.6938439+08:00",
+      "Version": "2.4.1"
     },
     {
       "Info": "",
@@ -501,8 +501,8 @@
       "Info": "",
       "Name": "pwsh",
       "Source": "main",
-      "Updated": "2026-10-26T21:38:49.7569649+08:00",
-      "Version": "7.6.9"
+      "Updated": "2026-11-12T15:03:55.3157765+08:00",
+      "Version": "7.7.0"
     },
     {
       "Info": "",
@@ -529,8 +529,8 @@
       "Info": "",
       "Name": "resvg",
       "Source": "main",
-      "Updated": "2026-11-04T14:20:46.2310169+08:00",
-      "Version": "0.49.0"
+      "Updated": "2026-11-12T15:06:49.3584073+08:00",
+      "Version": "0.50.0"
     },
     {
       "Info": "",
@@ -543,15 +543,15 @@
       "Info": "",
       "Name": "rio",
       "Source": "extras",
-      "Updated": "2026-11-01T15:11:00.5143395+08:00",
-      "Version": "0.5.29"
+      "Updated": "2026-11-25T14:52:59.6638642+08:00",
+      "Version": "0.5.32"
     },
     {
       "Info": "",
       "Name": "ripgrep",
       "Source": "main",
-      "Updated": "2026-07-22T08:55:30.2430056+08:00",
-      "Version": "15.2.0"
+      "Updated": "2026-11-25T14:53:07.6142252+08:00",
+      "Version": "16.0.0"
     },
     {
       "Info": "",
@@ -564,8 +564,8 @@
       "Info": "",
       "Name": "rufus",
       "Source": "extras",
-      "Updated": "2026-07-07T08:37:47.1751569+08:00",
-      "Version": "4.15"
+      "Updated": "2026-11-25T14:53:13.5736476+08:00",
+      "Version": "4.16"
     },
     {
       "Info": "",
@@ -592,8 +592,8 @@
       "Info": "",
       "Name": "superfile",
       "Source": "main",
-      "Updated": "2026-11-01T16:22:40.5566345+08:00",
-      "Version": "1.6.0"
+      "Updated": "2026-11-25T14:53:17.0627917+08:00",
+      "Version": "1.6.1"
     },
     {
       "Info": "",
@@ -606,8 +606,8 @@
       "Info": "",
       "Name": "surge-downloader",
       "Source": "le-bucket",
-      "Updated": "2026-10-31T21:37:03.4723906+08:00",
-      "Version": "0.12.4"
+      "Updated": "2026-11-25T14:53:19.6551183+08:00",
+      "Version": "0.13.0"
     },
     {
       "Info": "",
@@ -634,15 +634,15 @@
       "Info": "",
       "Name": "tombi",
       "Source": "main",
-      "Updated": "2026-11-07T12:50:53.7364446+08:00",
-      "Version": "1.10.0"
+      "Updated": "2026-11-25T14:53:22.5719136+08:00",
+      "Version": "1.11.3"
     },
     {
       "Info": "",
       "Name": "uv",
       "Source": "main",
-      "Updated": "2026-11-04T14:20:58.5574217+08:00",
-      "Version": "0.13.7"
+      "Updated": "2026-11-25T14:53:27.4027566+08:00",
+      "Version": "0.13.10"
     },
     {
       "Info": "",
@@ -676,8 +676,8 @@
       "Info": "",
       "Name": "windowsdesktop-runtime-8.0",
       "Source": "versions",
-      "Updated": "2026-10-26T21:45:55.5013651+08:00",
-      "Version": "8.0.33"
+      "Updated": "2026-11-12T15:07:55.7831395+08:00",
+      "Version": "8.0.34"
     },
     {
       "Info": "",
@@ -689,9 +689,9 @@
     {
       "Info": "",
       "Name": "xxmi",
-      "Source": "games",
-      "Updated": "2026-10-21T19:43:06.8071108+08:00",
-      "Version": "2.4.9"
+      "Source": "C:\\Users\\notso\\Git\\NSPC911\\le-bucket\\bucket\\xxmi.json",
+      "Updated": "2026-11-26T10:16:05.1575864+08:00",
+      "Version": "2.5.0"
     },
     {
       "Info": "",
@@ -704,21 +704,15 @@
       "Info": "",
       "Name": "yazi-nightly",
       "Source": "versions",
-      "Updated": "2026-10-12T17:55:34.8755118+08:00",
-      "Version": "ffb2e78"
+      "Updated": "2026-11-26T18:48:29.4533238+08:00",
+      "Version": "af68506"
     },
     {
       "Info": "",
-      "Name": "zellij",
-      "Source": "main",
-      "Updated": "2026-09-04T21:31:16.6095224+08:00",
-      "Version": "0.45.1"
-    },
-    {
-      "Info": "Install failed",
       "Name": "zen-browser",
-      "Updated": "2026-11-10T18:10:22.057403+08:00",
-      "Version": "1.23.4b"
+      "Source": "extras",
+      "Updated": "2026-11-25T14:53:46.366639+08:00",
+      "Version": "1.24.3b"
     },
     {
       "Info": "",
@@ -730,40 +724,40 @@
   ],
   "buckets": [
     {
-      "Manifests": 1711,
+      "Manifests": 1730,
       "Name": "main",
       "Source": "https://github.com/ScoopInstaller/Main",
-      "Updated": "2026-11-11T08:41:43+08:00"
+      "Updated": "2026-11-30T08:46:40+08:00"
     },
     {
-      "Manifests": 2467,
+      "Manifests": 2479,
       "Name": "extras",
       "Source": "https://github.com/ScoopInstaller/Extras",
-      "Updated": "2026-11-11T08:44:21+08:00"
+      "Updated": "2026-11-30T08:47:33+08:00"
     },
     {
-      "Manifests": 646,
+      "Manifests": 651,
       "Name": "versions",
       "Source": "https://github.com/ScoopInstaller/Versions",
-      "Updated": "2026-11-11T05:52:21+08:00"
+      "Updated": "2026-11-30T06:45:37+08:00"
     },
     {
-      "Manifests": 134,
+      "Manifests": 135,
       "Name": "nonportable",
       "Source": "https://github.com/ScoopInstaller/Nonportable",
-      "Updated": "2026-11-11T05:51:10+08:00"
+      "Updated": "2026-11-30T06:45:42+08:00"
     },
     {
-      "Manifests": 424,
+      "Manifests": 427,
       "Name": "games",
       "Source": "https://github.com/Calinou/scoop-games",
-      "Updated": "2026-11-11T05:50:26+08:00"
+      "Updated": "2026-11-30T06:43:12+08:00"
     },
     {
-      "Manifests": 40,
+      "Manifests": 41,
       "Name": "le-bucket",
       "Source": "https://github.com/NSPC911/le-bucket",
-      "Updated": "2026-11-11T05:50:33+08:00"
+      "Updated": "2026-11-29T00:58:26+08:00"
     }
   ],
   "config": {
