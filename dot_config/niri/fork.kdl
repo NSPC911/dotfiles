@@ -29,4 +29,12 @@ window-rule {
     force-render 20
 }
 
+gestures {
+    window-drag-snap {
+        default true
+        mod-key "Shift"
+        monitor-snap-distance 24  // in pixels
+    }
+}
+
 include "base.kdl"

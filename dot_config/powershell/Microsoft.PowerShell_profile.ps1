@@ -203,7 +203,6 @@ function nuke {
     if (-not $ProcessName.EndsWith('.exe')) { $ProcessName = "$ProcessName.exe" }
     taskkill.exe /F /IM $ProcessName
 }
-Set-Alias -Name "whereis" -Value "where.exe"
 
 # i keep typing it
 $ExecutionContext.InvokeCommand.CommandNotFoundAction = {
@@ -258,7 +257,9 @@ function imgcat {
     wezterm imgcat --resample-filter nearest --resample-format png $args
 }
 
-if (-not ($IsWindows)) {
+if ($IsWindows) {
+    Set-Alias -Name "which" -Value "where.exe"
+} else {
     Set-Alias -Name "ls" -Value "Get-ChildItem"
     Set-Alias -Name "rm" -Value "Remove-Item"
     Set-Alias -Name "mv" -Value "Move-Item"
@@ -362,7 +363,7 @@ function pyvenv() {
         }
         if ($null -eq (poetry env list)) {
             Write-Host "┌❯ Creating new virtual environment"
-        } else{
+        } else {
             Write-Host "┌❯ Activating virtual environment"
         }
         Write-Host "└─$yellow poetry env activate | Invoke-Expression"
@@ -511,11 +512,11 @@ Write-Host $homeAndClearLine"Adding Plugins `e[s" -NoNewLine
 Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete
 if ($IsWindows) {
     Remove-PSReadLineKeyHandler -Key "F2"
-    Set-PSReadLineKeyHandler -Chord Ctrl+Enter -Function SwitchPredictionView -TerminateOrphanedConsoleApps
+    Set-PSReadLineKeyHandler -Chord Ctrl+Enter -Function SwitchPredictionView
 }
 Set-PSReadLineKeyHandler -Chord Ctrl+e -Function ViEditVisually
 Set-PSReadLineKeyHandler -Chord Alt+l -ScriptBlock { [Microsoft.PowerShell.PSConsoleReadLine]::InvokePrompt() }
-Set-PSReadLineOption -HistoryNoDuplicates -PredictionViewStyle InlineView -ShowToolTips -Colors @{
+Set-PSReadLineOption -HistoryNoDuplicates -PredictionViewStyle InlineView -TerminateOrphanedConsoleApps -ShowToolTips -Colors @{
         ListPredictionSelected = "`e[7m"
         Selection = "`e[7m"
         Parameter = "`e[38;5;245m"
@@ -822,9 +823,13 @@ function nf {
 import nerdfont
 
 # need to do this else there is duplicates
-icons = {k: v for k, v in nerdfont.icons.items()}
+# icons = {v: k for k, v in nerdfont.icons.items()}
+# icons = {v: k for k, v in icons.items()}
+icons = {k: v for k, v in sorted({(k, v) for k, v in nerdfont.icons.items()})}
 
 for name, icon in icons.items():
+    if name.startswith("nf-") and icons.get(name[3:]) == icon:
+        continue
     hexed = hex(ord(icon))[2:].upper()
     if len(hexed) <= 4:
         hexed = f"    \\u{hexed:0>4}"

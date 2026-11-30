@@ -35,11 +35,22 @@ if wezterm.target_triple:find("linux") then
 	config.window_decorations = "NONE"
 else
 	if wezterm.target_triple:find("windows") then
-		config.webgpu_preferred_adapter = wezterm.gui.enumerate_gpus()[1]
+		if wezterm.gui then
+			config.webgpu_preferred_adapter = wezterm.gui.enumerate_gpus()[1]
+		end
 		config.win32_system_backdrop = "Disable"
 	end
 	config.window_decorations = "NONE | RESIZE"
 end
+
+-- -- mux
+-- config.unix_domains = {
+--   {
+--     name = 'unix',
+--     no_serve_automatically = false,
+--   },
+-- }
+-- config.default_gui_startup_args = { 'connect', 'unix' }
 
 config.window_padding = {
 	left = 8,

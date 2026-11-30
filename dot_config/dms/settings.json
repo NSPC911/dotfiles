@@ -18,7 +18,7 @@
   "blurBorderColor": "primary",
   "blurBorderOpacity": 0,
   "systemTrayIconTintSaturation": 0,
-  "systemTrayIconTintStrength": 200,
+  "systemTrayIconTintStrength": 0,
   "controlCenterWidgets": [
     {
       "id": "user",
@@ -67,7 +67,7 @@
     {
       "id": "brightnessSlider",
       "enabled": true,
-      "deviceName": "backlight:intel_backlight",
+      "deviceName": "software:DP-1",
       "w": 4,
       "h": 1,
       "col": 4,
@@ -201,6 +201,14 @@
     {
       "id": "settings",
       "enabled": true
+    },
+    {
+      "id": "wellbeing",
+      "enabled": false
+    },
+    {
+      "id": "notifications",
+      "enabled": false
     }
   ],
   "networkPreference": "wifi",
@@ -334,18 +342,27 @@
           "enabled": false,
           "focusedWindowSize": 1,
           "focusedWindowCompactMode": false
+        },
+        {
+          "id": "discordVoice",
+          "enabled": true
         }
       ],
       "centerWidgets": [
         {
           "id": "memUsage",
           "enabled": true,
-          "minimumWidth": true
+          "minimumWidth": true,
+          "showSwap": false,
+          "showInGb": false
         },
         {
           "id": "clock",
           "enabled": true,
-          "clockCompactMode": false
+          "clockCompactMode": false,
+          "clockDateOrder": "timeFirst",
+          "clockNotificationBadge": false,
+          "clockClickAction": "dash"
         },
         {
           "id": "cpuUsage",
@@ -356,11 +373,17 @@
       "rightWidgets": [
         {
           "id": "systemTray",
-          "enabled": true
+          "enabled": true,
+          "trayUseInlineExpansion": false,
+          "trayMaxVisibleItems": 0,
+          "trayIconSpacing": 0
         },
         {
           "id": "battery",
-          "enabled": true
+          "enabled": true,
+          "showBatteryPercentOnlyOnBattery": false,
+          "showBatteryTime": false,
+          "showBatteryPowerCharging": false
         },
         {
           "id": "controlCenterButton",
@@ -399,7 +422,7 @@
       "borderThickness": 1,
       "widgetOutlineEnabled": false,
       "widgetOutlineColor": "primary",
-      "widgetOutlineOpacity": 1,
+      "widgetOutlineOpacity": 0,
       "widgetOutlineThickness": 1,
       "fontScale": 1,
       "autoHide": false,
@@ -428,7 +451,12 @@
       "followInterfaceStyle": true,
       "widgetFollowInterfaceStyle": false,
       "dot": false,
-      "island": false
+      "island": false,
+      "barLengthMode": "full",
+      "attachToScreenEdge": false,
+      "barLengthPadding": 0,
+      "widgetStyle": "pills",
+      "batteryColorMode": "theme"
     },
     {
       "id": "bar1782612780577",
@@ -499,7 +527,7 @@
       "shadowDirection": "top",
       "shadowColorMode": "text",
       "shadowCustomColor": "#000000",
-      "clickThrough": false,
+      "clickThrough": true,
       "followInterfaceStyle": false,
       "widgetFollowInterfaceStyle": true
     },
@@ -670,7 +698,7 @@
         "all"
       ],
       "showOnLastDisplay": true,
-      "position": 1,
+      "position": 2,
       "mode": "compact",
       "middleClickAction": "close",
       "taskbarAlign": "center",
@@ -788,7 +816,7 @@
   "osdKeyboardLayoutEnabled": false,
   "mouseNaturalScroll": false,
   "mouseScrollFactor": 1,
-  "mouseAccelSpeed": 0.4,
+  "mouseAccelSpeed": 0,
   "touchpadDragLock": false,
   "powerMenuActions": [
     "reboot",
@@ -1037,5 +1065,20 @@
         "syncPositionAcrossScreens": true
       }
     }
-  ]
+  ],
+  "mouseAccelProfile": "default",
+  "lockScreenFontFamily": "CaskaydiaCove NF",
+  "lockScreenWallpaperPath": "/home/nspc911/Pictures/Wallpapers/fluffy-moon.gif",
+  "lockScreenVideoEnabled": true,
+  "widgetBackgroundColor": "default",
+  "widgetColorMode": "default",
+  "clipboardSize": "compact",
+  "clipboardUseOverlayLayer": true,
+  "clipboardVisibleEntryActions": [
+    "pin",
+    "edit",
+    "delete"
+  ],
+  "showWeekNumber": false,
+  "systemTrayIconTintMode": "none"
 }

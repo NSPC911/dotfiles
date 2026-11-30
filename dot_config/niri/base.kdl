@@ -316,6 +316,7 @@ window-rule {
 
 window-rule {
     match app-id=r"zen"
+    match app-id=r"firefox"
     match app-id="Alacritty"
     match app-id="rio"
     match app-id="dev.faetalize.waytator"
@@ -336,6 +337,7 @@ window-rule {
     match app-id="vesktop"
     match app-id="discord"
     match app-id="steam"
+    match app-id="gamescope"
     match app-id="Beeper"
     open-on-workspace "messages"
     draw-border-with-background false
@@ -396,6 +398,14 @@ window-rule {
     background-effect {
         xray true
     }
+}
+
+window-rule {
+    match app-id="wofi"
+    open-floating true
+    baba-is-float true
+    default-column-width { fixed 984; }
+    default-window-height { fixed 462; }
 }
 
 // -------------- Environment Variables --------------

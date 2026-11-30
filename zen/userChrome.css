@@ -15,7 +15,8 @@
   --bright-border-color: #88c0d0;
   --bright-border: var(--bright-border-size) solid var(--bright-border-color);
   --alternate-bright-border-color: #848ead;
-  --alternate-bright-border: var(--bright-border-size) solid var(--alternate-bright-border-color);
+  --alternate-bright-border: var(--bright-border-size) solid
+    var(--alternate-bright-border-color);
   --white: #eceff4;
 }
 
@@ -32,7 +33,9 @@
 }
 
 #urlbar[open] {
-  transition: box-shadow 0.5s ease, backdrop-filter 0.5s ease;
+  transition:
+    box-shadow 0.5s ease,
+    backdrop-filter 0.5s ease;
   box-shadow: 5px 5px 20px black;
   backdrop-filter: blur(10px);
 }
@@ -73,28 +76,31 @@
       padding: 0 !important;
       border: var(--dark-border);
       box-shadow: none !important;
-      &::before,
-      &::after {
-        display: none;
-      }
+      &::before, &::after { display: none }
     }
   }
   &:not(:has(> #zen-sidebar-top-buttons)) {
     &:is(
-      [zen-has-implicit-hover],
-      [zen-has-hover],
-      [zen-user-show],
-      [has-popup-menu="true"]
-    ) ~ #zen-appcontent-wrapper
+        [zen-has-implicit-hover],
+        [zen-has-hover],
+        [zen-user-show],
+        [has-popup-menu="true"]
+      )
+      ~ #zen-appcontent-wrapper
       > #zen-tabbox-wrapper {
-        transform: translateX(calc((var(--n-zen-sidebar-width) + var(--gap)) * var(--multiplier) + var(--fullscreen-side))) !important;
+      transform: translateX(calc(
+          (var(--n-zen-sidebar-width) + var(--gap)) * var(--multiplier) +
+            var(--fullscreen-side)
+        )) !important;
     }
     &[flash-popup="true"]:not(:is(
-      [zen-has-implicit-hover],
-      [zen-has-hover],
-      [zen-user-show],
-      [has-popup-menu="true"])
-    ) > #titlebar > .zen-toolbar-background {
+        [zen-has-implicit-hover],
+        [zen-has-hover],
+        [zen-user-show],
+        [has-popup-menu="true"]
+      ))
+      > #titlebar
+      > .zen-toolbar-background {
       background: #2e3440 !important;
     }
   }
@@ -105,11 +111,15 @@
   scale: 0.95;
 }
 .browserStack {
-  transition: filter 0.5s ease, scale 0.5s ease
+  transition:
+    filter 0.5s ease,
+    scale 0.5s ease;
 }
 
 .browserStack browser {
-  transition: scale 0.2s ease, transform 0.2s ease
+  transition:
+    scale 0.2s ease,
+    transform 0.2s ease;
 }
 
 .browserStack:has(
@@ -141,33 +151,22 @@
     margin-left: 5px !important;
     border-radius: 50px;
     transition: all 100ms;
-    &.titlebar-min {
-      background-color: hsl(130, 50%, 40%) !important;
-    }
-    &.titlebar-max,
-    &.titlebar-restore {
-      background-color: hsl(60, 50%, 50%) !important;
-    }
-    &.titlebar-close {
-      background-color: hsl(0, 50%, 50%) !important;
-    }
-    > image {
-      visibility: collapse !important;
-    }
-    &:hover {
-      min-height: 20px !important;
-    }
-    &::before {
-      display: none !important;
-    }
+    &.titlebar-min { background-color: hsl(130, 50%, 40%) !important }
+    &.titlebar-max, &.titlebar-restore
+    { background-color: hsl(60, 50%, 50%) !important }
+
+    &.titlebar-close { background-color: hsl(0, 50%, 50%) !important}
+    > image { visibility: collapse !important }
+    &:hover { min-height: 20px !important }
+    &::before { display: none !important }
   }
 }
 @keyframes background_tab {
-  0%, 100% { transform: scale(1) translateX(0%) }
-  45%, 55% { transform: scale(0.95) translate(2.5%) }
+  0%, 100% { transform: scale(1) translateX(0%)      }
+  45%, 55% { transform: scale(0.95) translate(2.5%)  }
 }
 @keyframes clipboard_added {
-  0%, 100% { transform: scale(1) translateY(0%) }
+  0%, 100% { transform: scale(1) translateY(0%)      }
   45%, 55% { transform: scale(0.95) translateY(2.5%) }
 }
 
@@ -187,9 +186,7 @@
   100% { border: 0px solid transparent }
 }
 
-#zen-loading-progress-bar {
-  display: none !important
-}
+#zen-loading-progress-bar { display: none !important }
 
 .browserSidebarContainer::after {
   content: "";
@@ -207,7 +204,9 @@
   top: 2px !important;
   bottom: 2px;
   left: 10% !important;
-  border-radius: calc(var(--zen-native-inner-radius) / var(--zen-squircle-value)) !important;
+  border-radius: calc(
+    var(--zen-native-inner-radius) / var(--zen-squircle-value)
+  ) !important;
 }
 
 .browserSidebarContainer:not(:has(> #zen-loading-progress-bar))::after {
@@ -221,17 +220,28 @@
 }
 
 .browserSidebarContainer[is-zen-split="true"] {
-  .deck-selected { outline: none !important }
-  & > .browserContainer {
-    transition: border 0.25s linear !important;
-    border: var(--dark-border) !important;
+  .deck-selected {
+    outline: none !important;
   }
-  &.deck-selected:not(:has(> #zen-loading-progress-bar)) > .browserContainer
-  { border: var(--bright-border) !important; margin-right: 1px !important; }
+  & > .browserContainer::before {
+    transition: border 0.25s linear !important;
+    content: "";
+    inset: -2px !important;
+    position: absolute;
+    border: var(--dark-border);
+    border-radius: calc(
+    var(--zen-native-inner-radius) / var(--zen-squircle-value)
+  ) !important;
+    pointer-events: none;
+  }
+  &.deck-selected:not(:has(> #zen-loading-progress-bar)) > .browserContainer::before {
+    border: var(--bright-border);
+  }
 }
 
-.browserSidebarContainer.deck-selected[is-zen-split="true"]
-{ outline: none !important }
+.browserSidebarContainer.deck-selected[is-zen-split="true"] {
+  outline: none !important;
+}
 
 .browserSidebarContainer .zen-view-splitter-header {
   transition: background 0.25s linear;
@@ -252,16 +262,20 @@
 }
 
 hbox.browserSidebarContainer {
-  transition: filter 0.5s ease, transform 0.5s ease;
+  transition:
+    filter 0.5s ease,
+    transform 0.5s ease;
   /* this is to solve a specific eyesore i have where for some unknown
-     reason, the border right on a split on the left can just become 
+     reason, the border right on a split on the left can just become
      thinner, some weird dark css magic happening ig so like quick fix */
   padding-right: 1px;
   /* im not entirely sure why dragging a tab into a split
-     results in it getting a transform style property 
+     results in it getting a transform style property
      checking for :none seems to fix it though            */
   &[style*="transform"]:not([style*="transform: none"]) {
-    transition: filter 0.75s ease, transform 0.5s ease;
+    transition:
+      filter 0.75s ease,
+      transform 0.5s ease;
     filter: blur(10px);
   }
 }
@@ -275,64 +289,56 @@ hbox.browserSidebarContainer {
   bottom: 0;
   top: 0;
   & ~ #tabbrowser-tabpanels {
-    transform: translateX(208px)
+    transform: translateX(208px);
   }
 }
 
+.zen-view-splitter-header-container toolbarbutton {
+  scale: 1.125;
+  transform: translateY(1.5px)
+}
 
-/* blur glance/preview thing 
+/* blur glance/preview thing
    i think this is broken though */
 [animating-background="true"] #zen-tabbox-wrapper {
-  filter: blur(10px)
+  filter: blur(10px);
 }
 
 /* some generic overrides that ive yet to comment */
 #zen-main-app-wrapper {
-  .tab-close-button {
-    position: absolute !important;
-  }
-  .urlbar-background {
-    background: var(--funny-accent-background-colour) !important;
-  }
-  #urlbar-results * {
-    color: white !important;
-  }
+  .tab-close-button { position: absolute !important }
+  .urlbar-background { background: var(--funny-accent-background-colour) !important }
+  #urlbar-results * { color: white !important }
   #downloadsPanel {
     --panel-background: var(--funny-accent-background-colour) !important;
     background-color: var(--funny-accent-background-colour) !important;
     backdrop-filter: blur(10px) !important;
   }
   /* didnt like the indicators tbh */
-  #zen-workspaces-button {
-    display: none !important;
-  }
+  #zen-workspaces-button { display: none !important }
   #zen-current-workspace-indicator-container
     > .zen-current-workspace-indicator:has(
       > .zen-current-workspace-indicator-icon
-    ) {
-    opacity: 1 !important;
-  }
+    ) { opacity: 1 !important }
 
-  .tab-background {
-    border-radius: 8px !important;
-  }
-  
+  .tab-background { border-radius: 8px !important }
+
   /* bounce right because tab is opening on
      left since i use left tab bar          */
   #tabbrowser-tabbox:has(
-      > #zen-toast-container > hbox > :is(
-          button#zen-open-background-tab-button
-      )
+      > #zen-toast-container > hbox > :is(button#zen-open-background-tab-button)
     )
     > #tabbrowser-tabpanels {
     animation: background_tab 0.25s ease;
   }
 
   #tabbrowser-tabbox:has(
-      > #zen-toast-container > hbox :is(
-        > button#zen-copy-current-url-button,
-        vbox > label[data-l10n-id="zen-copy-current-url-confirmation"]
-      )
+      > #zen-toast-container
+        > hbox
+        :is(
+          > button#zen-copy-current-url-button,
+          vbox > label[data-l10n-id="zen-copy-current-url-confirmation"]
+        )
     )
     > #tabbrowser-tabpanels {
     animation: clipboard_added 0.25s ease;
@@ -365,52 +371,34 @@ hbox.browserSidebarContainer {
       background: #2e3440ff !important;
       border: none !important;
       box-shadow: 0px 0px 5px black !important;
-      &:hover {
-        box-shadow: inset 0px 0px 5px black !important;
-      }
+      &:hover { box-shadow: inset 0px 0px 5px black !important }
     }
   }
 
   #swipe-nav-icon {
     transform: scaleX(1000%) translateX(-12.7px) scaleY(1000%);
-    .swipe-nav-icon-arrow {
-      transform: translateX(12.5%) !important;
-    }
+    .swipe-nav-icon-arrow { transform: translateX(12.5%) !important }
   }
   #zen-media-controls-toolbar > toolbaritem {
     backdrop-filter: blur(10px) !important;
     --zen-media-control-bg: var(--main-browser-background) !important;
     box-shadow: unset !important;
     border: 1px solid var(--toolbarbutton-hover-background);
-    #zen-media-info-vbox {
-      overflow-x: hidden !important;
-    }
+    #zen-media-info-vbox { overflow-x: hidden !important }
   }
-  [overflow] {
-    animation-timing-function: cubic-bezier(0.46, 0.03, 0.52, 0.96) !important;
-  }
-  findbar {
-    background: var(--funny-accent-background-colour) !important;
-  }
+  [overflow] { animation-timing-function: cubic-bezier(0.46, 0.03, 0.52, 0.96) !important }
+  findbar { background: var(--funny-accent-background-colour) !important }
   .zen-toast label {
     color: white;
   }
-  #tabbrowser-arrowscrollbox-periphery:hover .toolbarbutton-text:before {
-    content: "What now?";
-  }
-  #tabbrowser-arrowscrollbox-periphery:hover .toolbarbutton-icon {
-    rotate: 135deg;
-  }
-  #tabbrowser-arrowscrollbox-periphery .toolbarbutton-icon {
-    transition: rotate 0.125s ease-out;
-  }
+  #tabbrowser-arrowscrollbox-periphery:hover .toolbarbutton-text:before { content: "What now?" }
+  #tabbrowser-arrowscrollbox-periphery:hover .toolbarbutton-icon { rotate: 135deg }
+  #tabbrowser-arrowscrollbox-periphery .toolbarbutton-icon { transition: rotate 0.125s ease-out }
   #navigator-toolbox ~ #zen-appcontent-wrapper #zen-tabbox-wrapper {
     transition:
       filter 0.25s ease,
       margin 0.2s ease-in-out,
       transform 0.2s ease-in-out;
   }
-  #zenCreateNewPopup {
-    background: transparent !important;
-  }
+  #zenCreateNewPopup { background: transparent !important }
 }

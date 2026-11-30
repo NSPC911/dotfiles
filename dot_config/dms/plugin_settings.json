@@ -190,7 +190,7 @@
     "menuOpacity": 0
   },
   "discordVoice": {
-    "enabled": false
+    "enabled": true
   },
   "wallpaperBingWidget": {
     "enabled": true
@@ -203,7 +203,8 @@
     "fps": "60",
     "quality": "very_high",
     "recordAudio": true,
-    "recordCursor": true
+    "recordCursor": true,
+    "postRecordCommand": "wezterm -e tuirim $1"
   },
   "dankAudioVisualizer": {
     "enabled": false

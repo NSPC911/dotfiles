@@ -1,0 +1,54 @@
+[hotkeys]
+"Alt+E" = "mode mouse --toggle"
+
+[held_repeat]
+enabled = true
+interval_ms = 50
+accel_enabled = true
+
+[modes.mouse]
+indicator = "Mouse"
+
+[modes.mouse.hotkeys]
+"Alt+E" = "idle"
+i = "action move_mouse_relative --dx=0 --dy=-15"
+j = "action move_mouse_relative --dx=-15 --dy=0"
+k = "action move_mouse_relative --dx=0 --dy=15"
+l = "action move_mouse_relative --dx=15 --dy=0"
+"u" = "action scroll_left --steps=1"
+"o" = "action scroll_right --steps=1"
+"," = "action scroll_up --steps=1"
+"m" = "action scroll_down --steps=1"
+"Shift+I" = "action move_mouse_relative --dx=0 --dy=-3"
+"Shift+J" = "action move_mouse_relative --dx=-3 --dy=0"
+"Shift+K" = "action move_mouse_relative --dx=0 --dy=3"
+"Shift+L" = "action move_mouse_relative --dx=3 --dy=0"
+"Shift+U" = "action scroll_left --steps=1"
+"Shift+O" = "action scroll_right --steps=1"
+"<" = "action scroll_up --steps=1"
+"Shift+M" = "action scroll_down --steps=1"
+";" = "action left_click"
+"'" = "action right_click"
+n = "action left_click --toggle"
+"." = ["action left_click", "idle"]
+f = "recursive_grid --action move_mouse --on-exit='mode mouse'"
+"Alt+f" = "hints --action move_mouse --on-exit='mode mouse'"
+g = "bisect --cursor-selection-mode follow"
+Escape = "idle"
+q = "idle"
+p = "idle"
+
+[recursive_grid]
+grid_cols = 10
+grid_rows = 3
+max_depth = 2
+# Row-major: the same 30 labels as Mousemaster, in physical screen order.
+keys = "qwertyuiopasdfghjkl;zxcvbnm,./"
+
+[bisect.hotkeys]
+i = "action bisect --direction=up"
+j = "action bisect --direction=left"
+k = "action bisect --direction=down"
+l = "action bisect --direction=right"
+g = "mode mouse"
+Escape = "mode mouse"

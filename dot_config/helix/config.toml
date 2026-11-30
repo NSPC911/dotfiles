@@ -104,6 +104,7 @@ d = "goto_definition"
 W = ":flash"
 b = ":sh git log -L %{cursor_line}:%{file_path_absolute}"
 t = "goto_type_definition"
+y = "no_op"
 e = "no_op"
 f = "no_op"
 D = "no_op"
@@ -129,6 +130,7 @@ ret = "extend_to_file_start"
 W = ":flash-extend"
 b = ":sh git log -L %{cursor_line}:%{file_path_absolute}"
 t = "goto_type_definition"
+y = "no_op"
 e = "no_op"
 f = "no_op"
 D = "no_op"
@@ -223,9 +225,9 @@ i = [
   ":insert-output wezterm cli spawn --cwd %{current_working_directory} opencode",
   ":buffer-close!",
 ]
-v = [
+s = [
   ":new",
-  ":insert-output wezterm cli spawn --cwd %{current_working_directory} vibe",
+  ":insert-output wezterm cli split-pane --right --cwd %{current_working_directory} opencode",
   ":buffer-close!",
 ]
 
@@ -235,9 +237,9 @@ i = [
   ":insert-output wezterm cli spawn --cwd %{current_working_directory} opencode",
   ":buffer-close!",
 ]
-v = [
+s = [
   ":new",
-  ":insert-output wezterm cli spawn --cwd %{current_working_directory} vibe",
+  ":insert-output wezterm cli split-pane --right --cwd %{current_working_directory} opencode",
   ":buffer-close!",
 ]
 

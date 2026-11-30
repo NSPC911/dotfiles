@@ -45,5 +45,11 @@
       "extensions": [".toml"]
     }
   },
-  "plugin": ["opencode-wakatime", "@dietrichgebert/ponytail"]
+  "plugin": [
+    "opencode-wakatime",
+    "@dietrichgebert/ponytail"
+  ],
+  "plugins": [
+    "@slkiser/opencode-quota"
+  ]
 }
