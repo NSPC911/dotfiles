@@ -144,6 +144,7 @@ binds {
     MOD+SHIFT+CTRL+EQUAL                    { set-window-height "+1%"; }
 
     MOD+M                               { switch-preset-column-width; }
+    MOD+Z                               { switch-preset-column-width; }
 
     // --- Modes ---
     MOD+T                               { toggle-window-floating; }
@@ -389,6 +390,7 @@ window-rule {
     match app-id=r#"^dev\.faetalize\.waytator$"#
     match app-id="rio"
     match app-id=r"zen$" title="^Picture-in-Picture$"
+    // match app-id="steam_app_4732690" title="UIPlatform"  // arknights endfield
     open-floating true
 }
 
@@ -400,14 +402,6 @@ window-rule {
     }
 }
 
-window-rule {
-    match app-id="wofi"
-    open-floating true
-    baba-is-float true
-    default-column-width { fixed 984; }
-    default-window-height { fixed 462; }
-}
-
 // -------------- Environment Variables --------------
 // https://github.com/YaLTeR/niri/wiki/Configuration:-Miscellaneous#environment
 
@@ -416,7 +410,7 @@ environment {
     EDITOR "hx"
     ELECTRON_OZONE_PLATFORM_HINT "auto"
     PAGER "ov"
-    PATH "/usr/lib/powershell-7:/home/nspc911/.local/bin:/home/nspc911/.local/share/pnpm/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/nspc911/.cargo/bin:/home/nspc911/go/bin:/home/linuxbrew/.linuxbrew/bin"
+    PATH "/usr/lib/powershell-7:/home/nspg911/.local/bin:/home/nspg911/.local/share/pnpm/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/usr/lib/rustup/bin:/home/nspg911/.cargo/bin:/home/nspg911/go/bin:/home/linuxbrew/.linuxbrew/bin"
     QT_QPA_PLATFORM "wayland"
     QT_QPA_PLATFORMTHEME "gtk3"
     QT_QPA_PLATFORMTHEME_QT6 "gtk3"
@@ -530,7 +524,8 @@ spawn-sh-at-startup "/usr/lib/polkit-kde-authentication-agent-1 &"
 // """
 // spawn-at-startup "neru" "launch"
 
-spawn-at-startup "powershell" "-NoProfile" "/home/nspc911/.config/niri/niri-stream.ps1"
+spawn-at-startup "pwsh" "-NoProfile" "/home/nspg911/.config/niri/niri-stream.ps1"
+spawn-at-startup "neru" "launch"
 // spawn-at-startup "ignis" "init"
 // spawn-at-startup "swww-daemon"
 

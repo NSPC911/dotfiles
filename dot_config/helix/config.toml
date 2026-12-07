@@ -558,6 +558,7 @@ kitty-keyboard-protocol = "enabled"
 rounded-corners = true
 word-completion.trigger-length = 1
 gutters.line-numbers.min-width = 4 # enough for 9999 lines
+clipboard-provider = "termcode"
 
 [editor.smart-tab]
 enable = true

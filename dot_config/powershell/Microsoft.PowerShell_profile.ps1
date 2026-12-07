@@ -113,6 +113,7 @@ $completions = @{
     "wezterm" = "wezterm shell-completion --shell power-shell"
     "regolith" = "regolith completion powershell"
     "niri" = "niri completions power-shell"
+    "neru" = "neru completion powershell"
     "poe" = "poe _powershell_completion"
     "git" = "carapace git powershell"
     "systemctl" = "carapace systemctl powershell"
@@ -513,10 +514,11 @@ Set-PSReadlineKeyHandler -Key Tab -Function MenuComplete
 if ($IsWindows) {
     Remove-PSReadLineKeyHandler -Key "F2"
     Set-PSReadLineKeyHandler -Chord Ctrl+Enter -Function SwitchPredictionView
+    Set-PSReadlineOption -TerminateOrphanedConsoleApps
 }
 Set-PSReadLineKeyHandler -Chord Ctrl+e -Function ViEditVisually
 Set-PSReadLineKeyHandler -Chord Alt+l -ScriptBlock { [Microsoft.PowerShell.PSConsoleReadLine]::InvokePrompt() }
-Set-PSReadLineOption -HistoryNoDuplicates -PredictionViewStyle InlineView -TerminateOrphanedConsoleApps -ShowToolTips -Colors @{
+Set-PSReadLineOption -HistoryNoDuplicates -PredictionViewStyle InlineView -ShowToolTips -Colors @{
         ListPredictionSelected = "`e[7m"
         Selection = "`e[7m"
         Parameter = "`e[38;5;245m"
@@ -621,6 +623,14 @@ function chezsync {
         else { Write-Host "`e[1F! $path" -ForegroundColor Red }
     }
     Write-Host "`e[2K`e[1F"
+}
+
+function pwshfine {
+    # hyperfine but pwsh
+    param(
+        [Parameter(Mandatory)][scriptblock]$block
+    )
+    @(1..10) | ForEach-Object { measure-command -Expression $block } | Measure-Object -Property TotalMilliseconds -AllStats
 }
 
 ##### fzf plugin (needs that one powershell plugin) #####

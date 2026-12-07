@@ -15,7 +15,7 @@
 ; (require "fidget.hx/fidget.scm")
 
 ; https://github.com/Ra77a3l3-jar/who.hx
-(require "who/who.scm")
+; (require "who/who.scm")
 
 ; scroll snapped to center
 ; (require "./smooth-scroll.scm")

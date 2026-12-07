@@ -201,7 +201,7 @@
   "screenRecorder": {
     "enabled": true,
     "fps": "60",
-    "quality": "very_high",
+    "quality": "medium",
     "recordAudio": true,
     "recordCursor": true,
     "postRecordCommand": "wezterm -e tuirim $1"
@@ -243,7 +243,7 @@
   "emojiLauncher": {
     "enabled": true,
     "pasteOnSelect": true,
-    "recentEmojis": "✅,❤️,😅,μ,∆,😂,⚠️,🔫,😀"
+    "recentEmojis": "😭,✅,❤️,😅,μ,∆,😂,⚠️,🔫,😀"
   },
   "aiQuotas": {
     "enabled": false,

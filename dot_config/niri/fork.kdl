@@ -26,7 +26,13 @@ animations {
 }
 
 window-rule {
-    force-render 20
+    match app-id="^steam_app_4162040$"
+    match app-id="^steam_app_4732690$"
+    offscreen-fps 30
+}
+window-rule {
+    match app-id="zen"
+    offscreen-fps 1
 }
 
 gestures {

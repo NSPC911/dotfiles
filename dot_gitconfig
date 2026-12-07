@@ -18,10 +18,10 @@
     selected = manager
 [credential "https://github.com"]
 	helper =
-	helper = !gh.exe auth git-credential
+	helper = !gh auth git-credential
 [credential "https://gist.github.com"]
 	helper =
-	helper = !gh.exe auth git-credential
+	helper = !gh auth git-credential
 [credential]
 	helper = manager
 [credential "https://myhost.com"]
@@ -41,3 +41,8 @@
 	line-numbers = true
 [merge]
 	conflictStyle = zdiff3
+[filter "lfs"]
+	process = git-lfs filter-process
+	required = true
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f

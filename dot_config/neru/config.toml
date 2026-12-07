@@ -34,9 +34,7 @@ n = "action left_click --toggle"
 f = "recursive_grid --action move_mouse --on-exit='mode mouse'"
 "Alt+f" = "hints --action move_mouse --on-exit='mode mouse'"
 g = "bisect --cursor-selection-mode follow"
-Escape = "idle"
 q = "idle"
-p = "idle"
 
 [recursive_grid]
 grid_cols = 10

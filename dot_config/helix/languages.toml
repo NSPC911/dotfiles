@@ -107,7 +107,7 @@ args = [
   "-nop",
   "-nol",
   "-c",
-  "~/Git/PowerShellEditorServices/PowerShellEditorServices/Start-EditorServices.ps1",
+  "~/.local/share/PowerShellEditorServices/PowerShellEditorServices/Start-EditorServices.ps1",
   "-HostName",
   "Helix",
   "-HostProfileId",
@@ -116,7 +116,7 @@ args = [
   "Normal",
   "-Stdio",
   "-SessionDetailsPath",
-  "$HOME/Git/PowerShellEditorServices/PowerShellEditorServices.json",
+  "$HOME/.local/share/PowerShellEditorServices/PowerShellEditorServices.json",
 ]
 
 [[language]]

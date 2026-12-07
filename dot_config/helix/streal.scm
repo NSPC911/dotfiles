@@ -46,9 +46,9 @@
   ; keep it common
   (string-append (canonicalize-path "~")
                  (path-separator)
-                 "AppData"
+                 ".local"
                  (path-separator)
-                 "Roaming"
+                 "state"
                  (path-separator)
                  "helix"
                  (path-separator)

@@ -1,7 +1,7 @@
 {
   "currentThemeName": "custom",
   "currentThemeCategory": "custom",
-  "customThemeFile": "/home/nspc911/.config/DankMaterialShell/themes/nord/theme.json",
+  "customThemeFile": "/home/nspg911/.config/dms/themes/nord/theme.json",
   "runUserMatugenTemplates": false,
   "popupTransparency": 0.75,
   "controlCenterTileColorMode": "primaryContainer",
@@ -243,8 +243,8 @@
   "matugenTemplateZenBrowser": false,
   "matugenTemplateVesktop": false,
   "matugenTemplateEquibop": false,
-  "matugenTemplateGhostty": false,
-  "matugenTemplateKitty": false,
+  "matugenTemplateGhostty": true,
+  "matugenTemplateKitty": true,
   "matugenTemplateFoot": false,
   "matugenTemplateAlacritty": false,
   "matugenTemplateWezterm": false,
@@ -1069,7 +1069,7 @@
   "mouseAccelProfile": "default",
   "lockScreenFontFamily": "CaskaydiaCove NF",
   "lockScreenWallpaperPath": "/home/nspc911/Pictures/Wallpapers/fluffy-moon.gif",
-  "lockScreenVideoEnabled": true,
+  "lockScreenVideoEnabled": false,
   "widgetBackgroundColor": "default",
   "widgetColorMode": "default",
   "clipboardSize": "compact",
@@ -1080,5 +1080,13 @@
     "delete"
   ],
   "showWeekNumber": false,
-  "systemTrayIconTintMode": "none"
+  "systemTrayIconTintMode": "none",
+  "lockBeforeSuspend": true,
+  "lockPamExternallyManaged": true,
+  "matugenTemplateVencord": false,
+  "matugenTemplateZed": false,
+  "matugenTemplateNeovim": false,
+  "terminalsAlwaysDark": true,
+  "terminalPalette": "medium",
+  "terminalOpacity": 100
 }
