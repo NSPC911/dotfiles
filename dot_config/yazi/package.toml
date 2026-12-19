@@ -1,0 +1,7 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:compress"
+rev = "8fcb469"
+hash = "9e0e5dfccea66480c9d4e085c326e34b"
+
+[flavor]
+deps = []

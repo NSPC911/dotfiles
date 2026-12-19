@@ -47,8 +47,8 @@ binds {
     MOD+CTRL+RETURN      hotkey-overlay-title="Open Terminal: ghostty" { spawn-sh "ghostty"; }
     MOD+SPACE            hotkey-overlay-title="Open App List: dms"     { spawn-sh "dms ipc spotlight-bar toggle"; }
     MOD+S                hotkey-overlay-title="Open App Launcher: dms" { spawn-sh "dms ipc spotlight toggle"; }
-    MOD+SHIFT+L          hotkey-overlay-title="Show DMS Power Menu"    { spawn-sh "dms ipc call powermenu toggle"; }
-    MOD+L                hotkey-overlay-title="Show DMS Power Menu"    { spawn-sh "dms ipc call lock lock"; }
+    MOD+SHIFT+Q          hotkey-overlay-title="Show DMS Power Menu"    { spawn-sh "dms ipc call powermenu toggle"; }
+    MOD+CTRL+Q           hotkey-overlay-title="Show DMS Power Menu"    { spawn-sh "dms ipc call lock lock"; }
     MOD+E                hotkey-overlay-title="File Manager: Nautilus" { spawn-sh "nautilus"; }
 
     // --- Audio Controls ---
@@ -73,17 +73,17 @@ binds {
     // --- Window Movement and Focus ---
     MOD+Q                               { close-window; }
 
-    MOD+LEFT                            { focus-column-left; }
-    MOD+RIGHT                           { focus-column-right; }
-    MOD+UP                              { focus-window-up; }
-    MOD+DOWN                            { focus-window-down; }
+    MOD+J                               { focus-column-left; }
+    MOD+L                               { focus-column-right; }
+    MOD+I                               { focus-window-up; }
+    MOD+K                               { focus-window-down; }
 
-    MOD+CTRL+LEFT                       { consume-or-expel-window-left; }
-    MOD+CTRL+RIGHT                      { consume-or-expel-window-right; }
-    MOD+SHIFT+LEFT                      { move-column-left; }
-    MOD+SHIFT+RIGHT                     { move-column-right; }
-    MOD+SHIFT+UP                        { move-window-up; }
-    MOD+SHIFT+DOWN                      { move-window-down; }
+    MOD+CTRL+J                          { consume-or-expel-window-left; }
+    MOD+CTRL+L                          { consume-or-expel-window-right; }
+    MOD+SHIFT+J                         { move-column-left; }
+    MOD+SHIFT+L                         { move-column-right; }
+    MOD+SHIFT+I                         { move-window-up; }
+    MOD+SHIFT+K                         { move-window-down; }
 
     MOD+HOME                            { focus-column-first; }
     MOD+END                             { focus-column-last; }

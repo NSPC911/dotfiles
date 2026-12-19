@@ -1,4 +1,4 @@
-7zip
+7zip-zstd-bin
 accessibility-inspector
 accountsservice
 alacritty
@@ -71,16 +71,6 @@ dnsmasq
 dolphin
 dolphin-plugins
 dosfstools
-dotnet-azure-core
-dotnet-build-deps-10.0
-dotnet-humanizer-core-2
-dotnet-json-more-net-2
-dotnet-jsonpointer-net-5
-dotnet-microsoft-identity-client
-dotnet-newtonsoft-json
-dotnet-source-build-reference-packages-10.0
-dotnet-system-clientmodel
-dotnet-system-io-ports-native-10.0
 downgrade
 driftwm-bin
 duf
@@ -111,6 +101,7 @@ foomatic-db-ppds
 foot
 fprintd
 fsarchiver
+fwupd
 gamescope
 ghostty
 git
@@ -147,6 +138,7 @@ hyperfine
 iamb-bin
 imagemagick
 inetutils
+intel-compute-runtime
 intel-lpmd
 intel-media-driver
 intel-ucode
@@ -184,11 +176,9 @@ lib32-cdparanoia
 lib32-dav1d
 lib32-duktape
 lib32-flex
-lib32-ghostscript
 lib32-giflib
 lib32-glew
 lib32-glib-networking
-lib32-gpm
 lib32-gtest
 lib32-ijs
 lib32-imlib2
@@ -196,12 +186,10 @@ lib32-jbig2dec
 lib32-leptonica
 lib32-libarchive
 lib32-libavc1394
-lib32-libavif
 lib32-libbpf
 lib32-libcaca
 lib32-libcap
 lib32-libdv
-lib32-libid3tag
 lib32-libidn
 lib32-libiec61883
 lib32-libnl
@@ -210,15 +198,12 @@ lib32-libpaper
 lib32-libpcap-git
 lib32-libproxy
 lib32-libpulse
-lib32-libraw
 lib32-libraw1394
 lib32-libshout
-lib32-libspectre
 lib32-libtheora
 lib32-libtirpc
 lib32-libvpx
 lib32-libwebp
-lib32-libyuv
 lib32-lz4
 lib32-mesa
 lib32-mpg123
@@ -226,10 +211,7 @@ lib32-opencl-mesa
 lib32-openjpeg2
 lib32-pam
 lib32-popt
-lib32-rav1e
-lib32-sdl2
 lib32-speex
-lib32-svt-av1
 lib32-taglib
 lib32-tesseract
 lib32-twolame
@@ -242,6 +224,7 @@ libgsf
 libinput-tools
 libopenraw
 libselinux
+libva-intel-driver
 libwnck3
 linux-cachyos
 linux-cachyos-bore-lto
@@ -301,7 +284,7 @@ onefetch
 openai-codex-bin
 openbsd-netcat
 opencl-mesa
-opencode-bin
+opencode
 openssh
 os-prober
 ov-bin
@@ -321,11 +304,11 @@ podman-compose
 poppler-glib
 power-profiles-daemon
 powershell-bin
+prek
 prismlauncher
 proton-cachyos-native
 proton-cachyos-slr
 proton-ge-custom-bin
-pstoedit-nomagick
 pv
 python
 python-defusedxml
@@ -353,6 +336,7 @@ sddm
 sddm-silent-theme
 sg3_utils
 shelly
+shelly-flatpak-backend
 skwd-deck-bin
 skwd-deck-steamworks-bin
 skwd-lens-bin
@@ -367,6 +351,7 @@ splix
 steam
 steamcmd
 steel-bin
+stevia
 sudo
 superfile
 superhtml-bin

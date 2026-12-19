@@ -250,7 +250,7 @@ local function get_process_title(tab)
 			end
 		end
 		if #title > 38 then
-			title = title:sub(1, 20) .. "..." .. title:sub(-15)
+			title = title:sub(1, 20) .. "…" .. title:sub(-15)
 		end
 	end
 	return title .. " "

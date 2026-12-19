@@ -1,6 +1,6 @@
 # dotfiles
 
-The alternate side, the linux version. Still Nord + Transparency.
+My Linux config files, Nord + Transparency
 
 ## Screenshots
 
@@ -12,21 +12,22 @@ The alternate side, the linux version. Still Nord + Transparency.
 
 #### Categories
 
-| Type                  | App                                                                                                                 | Location in repository                                                   |
-| --------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
-| Window Manager        | [niri](https://github.com/niri-wm/niri)                                                                             | `dot_config/niri/config.kdl`                                             |
-| GUI Shell             | [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell)                                               | `dot_config/DankMaterialShell/settings.json`                             |
-| Terminal **emulator** | [wezterm](https://github.com/wezterm/wezterm)                                                                       | `dot_wezterm.lua`                                                        |
-| Terminal              | [PowerShell 7.5](https://github.com/PowerShell/PowerShell)                                                          | `dot_config/powershell/Microsoft.PowerShell_profile.ps1`                 |
-| Fetch                 | [fastfetch](https://github.com/fastfetch-cli/fastfetch) + [gitfetch](https://github.com/Matars/gitfetch)            | fastfetch: `dot_config/fastfetch/config.jsonc`                           |
-| Prompt                | [oh-my-posh](https://github.com/jandedobbeleer/oh-my-posh)                                                          | `dot_config/kushal.omp.json`                                             |
-| Editor                | [helix](https://github.com/helix-editor/helix) [(custom built)](https://github.com/NSPC911-forks/helix/tree/patchy) | `dot_config/helix/`                                                      |
-| File Explorer (TUI)   | [rovr](https://github.com/NSPC911/rovr)                                                                             | `dot_config/rovr/`                                                       |
-| Browser               | [Zen](https://github.com/zen-browser/desktop)                                                                       | `zen/`                                                                   |
-| Discord Mod           | [Vencord](https://github.com/Vendicated/Vencord)                                                                    | [NSPC911/themes:vencord](https://github.com/NSPC911/themes/tree/vencord) |
-| Git UI                | [lazygit](https://github.com/jesseduffield/lazygit)                                                                 | `dot_config/lazygit/config.yml`                                          |
-| File Output           | [bat](https://github.com/sharkdp/bat)                                                                               | `dot_config/bat/config`                                                  |
-| Pager                 | [ov](https://github.com/noborus/ov)                                                                                 | `dot_config/ov/config.yaml`                                              |
+| Type                   | App                                                                                                                 | Location in repository                                                   |
+| ---------------------- | ------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| Window Manager         | [niri](https://github.com/niri-wm/niri)                                                                             | `dot_config/niri/config.kdl`                                             |
+| GUI Shell              | [DankMaterialShell](https://github.com/AvengeMedia/DankMaterialShell)                                               | `dot_config/DankMaterialShell/settings.json`                             |
+| Terminal **emulator**  | [wezterm](https://github.com/wezterm/wezterm)                                                                       | `dot_wezterm.lua`                                                        |
+| Terminal               | [PowerShell 7.5](https://github.com/PowerShell/PowerShell)                                                          | `dot_config/powershell/Microsoft.PowerShell_profile.ps1`                 |
+| Fetch                  | [fastfetch](https://github.com/fastfetch-cli/fastfetch) + [gitfetch](https://github.com/Matars/gitfetch)            | fastfetch: `dot_config/fastfetch/config.jsonc`                           |
+| Prompt                 | [oh-my-posh](https://github.com/jandedobbeleer/oh-my-posh)                                                          | `dot_config/kushal.omp.json`                                             |
+| Editor                 | [helix](https://github.com/helix-editor/helix) [(custom built)](https://github.com/NSPC911-forks/helix/tree/patchy) | `dot_config/helix/`                                                      |
+| File Explorer (TUI)    | [rovr](https://github.com/NSPC911/rovr)                                                                             | `dot_config/rovr/`                                                       |
+| Browser                | [Zen](https://github.com/zen-browser/desktop)                                                                       | `zen/`                                                                   |
+| Discord Mod            | [Vencord](https://github.com/Vendicated/Vencord)                                                                    | [NSPC911/themes:vencord](https://github.com/NSPC911/themes/tree/vencord) |
+| Git UI                 | [lazygit](https://github.com/jesseduffield/lazygit)                                                                 | `dot_config/lazygit/config.yml`                                          |
+| File Output            | [bat](https://github.com/sharkdp/bat)                                                                               | `dot_config/bat/config`                                                  |
+| Pager                  | [ov](https://github.com/noborus/ov)                                                                                 | `dot_config/ov/config.yaml`                                              |
+| Keyboard Mouse Control | [keyd](https://github.com/rvaiya/keyd) and [neru](https://github.com/y3owk1n/neru)                                  | `root/etc/keyd/` and `dot_config/neru/config.toml`                       |
 
 #### No config
 
@@ -60,16 +61,16 @@ The alternate side, the linux version. Still Nord + Transparency.
 #### uv tools
 <!--uv tool list --show-with --show-extras --show-version-specifiers, remove `- `-->
 ```
-ansible-lint v26.11.0
+ansible-lint v26.11.1
 batrachian-toad v0.6.20
 gitfetch v1.3.2 [required:  git+https://github.com/matars/gitfetch@4a113b5e05d200c83422d30e21391b47886186e0]
 hike v1.4.0
 poethepoet v0.49.0
-poetry v2.5.1 [with: more-itertools==11.0.2]
+poetry v2.5.3
 ptf v0.1.0 [required:  git+https://github.com/nspc911/ptf]
 pyright v1.1.414
 rich-cli v1.8.1
-ruff v0.17.5
+ruff v0.17.8
 ty v0.0.80 [required: ==0.0.80]
 ```
 
@@ -77,13 +78,13 @@ ty v0.0.80 [required: ==0.0.80]
 <!--pnpm list -g, remove header-->
 ```
 @ansible/ansible-language-server@26.6.0
-@astrojs/language-server@2.17.3
-@fsouza/prettierd@0.27.0
+@astrojs/language-server@2.17.4
+@fsouza/prettierd@0.29.0
 live-server@1.2.2
-oxfmt@0.51.0
-prettier@3.10.1
-typescript@6.0.3
-typescript-language-server@5.3.0
+oxfmt@0.83.0
+prettier@3.10.3
+typescript@7.1.2
+typescript-language-server@6.1.0
 vscode-langservers-extracted@4.10.0
 ```
 
@@ -110,11 +111,11 @@ vscode-langservers-extracted@4.10.0
 
 #### Previously used, but no longer using
 
-| Type                | App                                                                   | Location                                                           |
-| ------------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------ |
-| Terminal emulator   | [rio](https://github.com/raphamorim/rio)                              | `AppData/Local/rio/`                                               |
-| Terminal emulator   | [alacritty](https://github.com/alacritty/alacritty)                   | `AppData/Roaming/alacritty/`                                       |
-| File Explorer (TUI) | [superfile](https://github.com/yorukot/superfile)                     | `AppData/Local/superfile/`                                         |
+| Type                | App                                                 | Location                     |
+| ------------------- | --------------------------------------------------- | ---------------------------- |
+| Terminal emulator   | [rio](https://github.com/raphamorim/rio)            | `AppData/Local/rio/`         |
+| Terminal emulator   | [alacritty](https://github.com/alacritty/alacritty) | `AppData/Roaming/alacritty/` |
+| File Explorer (TUI) | [superfile](https://github.com/yorukot/superfile)   | `AppData/Local/superfile/`   |
 
 ### Stats
 <!--tokei --sort lines-->
@@ -124,16 +125,16 @@ vscode-langservers-extracted@4.10.0
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
  JSON                     15         4226         4226            0            0
  Scheme                    7         2467         2065          119          283
- TOML                     14         2076         1739          165          172
+ TOML                     16         2087         1749          165          173
  PowerShell                9         1510         1298           95          117
  CSS                       2          448          389           17           42
  YAML                      2          330          309           17            4
  Lua                       1          314          275           22           17
- Markdown                  2          164            0          138           26
+ Markdown                  2          171            0          139           32
  Shell                     1           99           58           26           15
  BASH                      1           84           60           13           11
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
- Total                    54        11718        10419          612          687
+ Total                    56        11736        10429          613          694
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ```
 
